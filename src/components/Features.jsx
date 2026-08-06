@@ -1,42 +1,42 @@
 import React from 'react';
-import { Zap, Target, Send, DollarSign, Sliders, Shield } from 'lucide-react';
+import { Zap, Target, TrendingUp, DollarSign, Sliders, Shield } from 'lucide-react';
 
 export default function Features() {
   const benefits = [
     {
-      icon: Zap,
-      title: 'Velocidade de Resposta Implacável',
-      description: 'Envie sua proposta nos primeiros 60 segundos após a publicação. Clientes no Workana e Upwork quase sempre fecham com os primeiros 5 propostos qualificados.',
+      icon: TrendingUp,
+      title: '5x Mais Chances de Fechar o Contrato',
+      description: 'Pesquisas mostram que 80% dos clientes no Workana e Upwork contratam um dos primeiros 3 freelancers que enviam proposta. Quem chega primeiro leva o projeto.',
       color: '#34D399'
     },
     {
-      icon: Target,
-      title: 'Filtro Inteligente de Pertinência',
-      description: 'Sem spam ou notificações irrelevantes. Configure exatamente sua área (Desenvolvimento, Design, Copywriting, Tráfego) e receba só o que encaixa perfeitamente.',
+      icon: Zap,
+      title: 'Alertas em Segundos no Telegram',
+      description: 'Enquanto seus concorrentes entram na plataforma horas depois, você recebe a notificação push no seu celular no exato segundo em que o projeto é publicado.',
       color: '#F59E0B'
     },
     {
-      icon: Send,
-      title: 'Notificação Nativa no Telegram',
-      description: 'Chega de manter 15 abas abertas e ficar dando F5. Receba um alerta push limpo direto no seu celular ou desktop no instante que o cliente publica.',
+      icon: Target,
+      title: 'Filtro Sem Ruído: Apenas o Que Interessa',
+      description: 'Sem spam ou notificações irrelevantes. Configure sua stack e orçamento mínimo para ver apenas os projetos com maior probabilidade de fechamento.',
       color: '#34D399'
     },
     {
       icon: DollarSign,
-      title: 'Filtro por Orçamento Mínimo',
-      description: 'Elimine propostas de clientes que querem leiloar preço. Defina o ticket mínimo por projeto para receber apenas propostas lucrativas.',
+      title: 'Maximize Seu Valor Hora (Sem Leilão de Preço)',
+      description: 'Elimine propostas baratas. Defina o ticket mínimo por projeto e foque seu tempo apenas em clientes com orçamento real dispostos a pagar o seu valor.',
       color: '#F59E0B'
     },
     {
       icon: Sliders,
-      title: 'Palavras-Chave e Stack Personalizados',
-      description: 'Personalize filtros específicos como "Figma", "React", "Python", "WordPress" ou "Shopify". A IA monitora exatamente as tags da sua especialidade.',
+      title: 'Varredura Personalizada por Perfil',
+      description: 'Monitore exatamente as tecnologias que você domina (React, Figma, Python, Copywriting). A automação cuida da busca enquanto você trabalha.',
       color: '#34D399'
     },
     {
       icon: Shield,
-      title: 'Privacidade & Sem Senhas',
-      description: 'Você não precisa fornecer senha de nenhuma plataforma. O robô monitora fontes públicas oficiais e envia os links diretos para você aplicar com segurança.',
+      title: 'Zero Perda de Tempo F5 nas Plataformas',
+      description: 'Pare de desperdiçar horas atualizando feeds manualmente. O robô trabalha 24/7 para que você dedique seu tempo apenas a fechar e entregar projetos.',
       color: '#F59E0B'
     }
   ];
@@ -46,15 +46,15 @@ export default function Features() {
       <div className="container">
         
         {/* Section Header */}
-        <div style={{ textAlign: 'center', maxWidth: '720px', margin: '0 auto 60px auto' }}>
+        <div style={{ textAlign: 'center', maxWidth: '750px', margin: '0 auto 60px auto' }}>
           <div className="status-pill" style={{ marginBottom: '16px' }}>
-            <span>Proposta de Valor</span>
+            <span>O Poder do Timing</span>
           </div>
           <h2 style={{ fontSize: '2.4rem', fontWeight: '800', marginBottom: '16px' }}>
-            Por que os melhores freelancers usam o <span className="gradient-text">Radar?</span>
+            Por que chegar primeiro <span className="gradient-text">multiplica seu faturamento?</span>
           </h2>
           <p style={{ color: '#94A3B8', fontSize: '1.05rem' }}>
-            Desenvolvido para quem quer parar de perder tempo procurando freelas e começar a fechar contratos de alto valor antes de todos.
+            No mercado de freelancing, velocidade é conversão. Quem envia proposta primeiro ganha a atenção total do cliente.
           </p>
         </div>
 

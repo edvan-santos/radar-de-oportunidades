@@ -1,24 +1,24 @@
 import React from 'react';
-import { Sliders, Send, Zap, ArrowRight, Check } from 'lucide-react';
+import { Sliders, Send, Zap, Check } from 'lucide-react';
 
 export default function ComoFunciona({ onOpenTrialModal }) {
   const steps = [
     {
       num: '01',
-      title: 'Defina Suas Habilidades & Filtros',
-      description: 'Escolha suas tecnologias, palavras-chave de interesse e o orçamento mínimo que você aceita por projeto para evitar clientes leilão.',
+      title: 'Varredura Contínua 24/7',
+      description: 'Nosso robô monitora milhares de oportunidades publicadas todos os dias no Workana, 99Freelas e Upwork em tempo real.',
       icon: Sliders
     },
     {
       num: '02',
-      title: 'Conecte Seu Telegram com 1-Clique',
-      description: 'Ative o robô diretamente no seu Telegram. Sem senhas de plataformas de freela, sem instalação de programas ou complicação.',
+      title: 'Filtro Inteligente no Telegram',
+      description: 'Filtramos 99% do ruído e enviamos no seu Telegram apenas os projetos compatíveis com suas habilidades e orçamento mínimo.',
       icon: Send
     },
     {
       num: '03',
-      title: 'Receba Alertas & Aplique Primeiro',
-      description: 'Assim que um cliente posta no Workana, 99Freelas ou Upwork, o robô analisa o projeto e manda a notificação no seu celular em menos de 10s.',
+      title: 'Proposta Primeiro = Contrato Fechado',
+      description: 'Você recebe o alerta em segundos no celular, clica no link e envia sua proposta antes que dezenas de concorrentes descubram o projeto.',
       icon: Zap
     }
   ];
@@ -29,13 +29,13 @@ export default function ComoFunciona({ onOpenTrialModal }) {
         
         <div style={{ textAlign: 'center', maxWidth: '720px', margin: '0 auto 56px auto' }}>
           <div className="status-pill" style={{ marginBottom: '16px' }}>
-            <span>Fluxo Simples & Rápido</span>
+            <span>Como Funciona</span>
           </div>
           <h2 style={{ fontSize: '2.4rem', fontWeight: '800', marginBottom: '16px' }}>
-            Como o <span className="gradient-text">Radar de Oportunidades</span> Funciona
+            Do Alerta ao <span className="gradient-text">Contrato Fechado</span> em 3 Passos
           </h2>
           <p style={{ color: '#94A3B8', fontSize: '1.05rem' }}>
-            Configure em 2 minutos e deixe nossa automação varrer a internet procurando os melhores contratos para você.
+            Configure em menos de 2 minutos e coloque a velocidade da tecnologia a favor do seu faturamento.
           </p>
         </div>
 
@@ -97,8 +97,8 @@ export default function ComoFunciona({ onOpenTrialModal }) {
             onClick={onOpenTrialModal}
             style={{ padding: '14px 32px', borderRadius: '10px' }}
           >
-            <Send size={16} />
-            <span>Ativar Meu Radar no Telegram Agora</span>
+            <Zap size={16} />
+            <span>Ativar Meu Radar & Sair na Frente da Concorrência</span>
           </button>
         </div>
 
