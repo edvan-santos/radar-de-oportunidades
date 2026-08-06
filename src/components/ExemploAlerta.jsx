@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Send, CheckCircle2, ArrowUpRight, Sparkles } from 'lucide-react';
+import { Send, ArrowUpRight, Star, Flame, Trophy, CheckCircle2 } from 'lucide-react';
 
 export default function ExemploAlerta({ onOpenTrialModal }) {
   const [activeCategory, setActiveCategory] = useState('dev');
@@ -7,24 +7,32 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
   const alertExamples = {
     dev: {
       category: 'Desenvolvimento Web / SaaS',
-      platform: 'WORKANA',
+      platform: 'WORKANA PRO',
       platformColor: '#F59E0B',
       title: '💻 Criação de Dashboard Web SaaS em React + Node.js',
-      description: 'Precisamos de um desenvolvedor experiente para criar um painel administrativo com integração de pagamentos via Stripe e webhook. Código limpo e TypeScript.',
+      description: 'Precisamos de um desenvolvedor experiente para criar um painel administrativo com integração de pagamentos via Stripe e webhook.',
       budget: 'R$ 4.500,00 – R$ 7.500,00',
       time: 'Há 14 segundos',
       match: 99,
+      clientRating: '★★★★☆',
+      clientHireRate: '89% dos projetos contratados',
+      proposalsCount: '3 propostas enviadas',
+      chance: 'Alta 🔥',
       tags: ['React', 'Node.js', 'Stripe API', 'TypeScript']
     },
     design: {
       category: 'UI/UX & Mobile Design',
-      platform: 'WORKANA',
+      platform: 'WORKANA PRO',
       platformColor: '#F59E0B',
       title: '🎨 Redesign Completo de App Mobile iOS/Android no Figma',
       description: 'Buscamos designer UI/UX para criar Design System e telas em alta fidelidade para app fintech de investimentos. Entregar protótipo navegável.',
       budget: 'R$ 3.800,00 – R$ 6.000,00',
       time: 'Há 28 segundos',
       match: 97,
+      clientRating: '★★★★★',
+      clientHireRate: '94% dos projetos contratados',
+      proposalsCount: '2 propostas enviadas',
+      chance: 'Alta 🔥',
       tags: ['Figma', 'UI/UX', 'Design System', 'Mobile']
     },
     copy: {
@@ -36,6 +44,10 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
       budget: 'R$ 2.500,00 – R$ 4.200,00',
       time: 'Há 45 segundos',
       match: 96,
+      clientRating: '★★★★☆',
+      clientHireRate: '85% dos projetos contratados',
+      proposalsCount: '4 propostas enviadas',
+      chance: 'Alta 🔥',
       tags: ['Copywriting', 'VSL', 'Landing Page', 'Vendas']
     },
     data: {
@@ -43,10 +55,14 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
       platform: 'UPWORK',
       platformColor: '#8B5CF6',
       title: '🐍 Script de Web Scraping & Automação de Dados em Python',
-      description: 'Desenvolvimento de automação em Python (Playwright / Selenium) para extração periódica de dados de e-commerce com envio para banco PostgreSQL.',
+      description: 'Desenvolvimento de automação em Python (Playwright / Selenium) para extração periódica de dados de e-commerce com envio para PostgreSQL.',
       budget: 'USD $800,00 – $1.500,00 (~R$ 7.500)',
       time: 'Há 1 minuto',
       match: 98,
+      clientRating: '★★★★★',
+      clientHireRate: '91% dos projetos contratados',
+      proposalsCount: '1 proposta enviada',
+      chance: 'Extrema 🚀',
       tags: ['Python', 'Web Scraping', 'PostgreSQL', 'Automação']
     }
   };
@@ -58,20 +74,20 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
       <div className="container">
         
         {/* Header */}
-        <div style={{ textAlign: 'center', maxWidth: '720px', margin: '0 auto 48px auto' }}>
+        <div style={{ textAlign: 'center', maxWidth: '750px', margin: '0 auto 48px auto' }}>
           <div className="status-pill" style={{ marginBottom: '16px' }}>
             <Send size={14} color="#34D399" />
-            <span>Demonstração do Alerta em Tempo Real</span>
+            <span>Alerta Inteligente Enriquecido</span>
           </div>
           <h2 style={{ fontSize: '2.4rem', fontWeight: '800', marginBottom: '16px' }}>
-            Veja exatamente como a <span className="gradient-text">Notificação Chega</span> no Telegram
+            Exemplo da <span className="gradient-text">Notificação Recebida</span> no Telegram
           </h2>
           <p style={{ color: '#94A3B8', fontSize: '1.05rem' }}>
-            Formatado para leitura instantânea no celular. Todas as informações essenciais na sua tela sem poluição.
+            Além do projeto, o robô traz os indicadores decisivos para você saber exatamente onde vale a pena mandar sua proposta.
           </p>
         </div>
 
-        {/* Category Selector Tabs */}
+        {/* Category Tabs */}
         <div style={{
           display: 'flex',
           justifyContent: 'center',
@@ -105,19 +121,19 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
           ))}
         </div>
 
-        {/* Telegram Card Mockup */}
+        {/* Enriched Telegram Card */}
         <div style={{ maxWidth: '680px', margin: '0 auto' }}>
           <div className="telegram-card" style={{ padding: '28px' }}>
             
-            {/* Telegram Header */}
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '20px', paddingBottom: '14px', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
+            {/* Header */}
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '18px', paddingBottom: '14px', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <div style={{ width: '38px', height: '38px', borderRadius: '50%', background: '#0088CC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   <Send size={18} color="#FFF" />
                 </div>
                 <div>
-                  <span style={{ fontWeight: '700', fontSize: '0.95rem', color: '#FFF' }}>Bot Radar de Oportunidades</span>
-                  <span style={{ fontSize: '0.78rem', color: '#64748B', display: 'block' }}>Canal Privado • Notificação Push Ativa</span>
+                  <span style={{ fontWeight: '700', fontSize: '0.95rem', color: '#FFF' }}>Radar de Oportunidades</span>
+                  <span style={{ fontSize: '0.78rem', color: '#64748B', display: 'block' }}>alerta de alta conversão</span>
                 </div>
               </div>
               <span style={{
@@ -129,11 +145,11 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
                 fontWeight: '700',
                 fontFamily: 'var(--font-mono)'
               }}>
-                {current.match}% Match IA
+                🎯 {current.match}% Compatibilidade
               </span>
             </div>
 
-            {/* Telegram Message Bubble */}
+            {/* Bubble */}
             <div className="telegram-bubble">
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.82rem', color: '#94A3B8', marginBottom: '10px' }}>
                 <span style={{ color: current.platformColor, fontWeight: '700' }}>🏛️ {current.platform}</span>
@@ -148,8 +164,39 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
                 {current.description}
               </p>
 
+              {/* Rich Intelligence Grid requested by User */}
+              <div style={{
+                display: 'grid',
+                gridTemplateColumns: '1fr 1fr 1fr',
+                gap: '10px',
+                padding: '12px',
+                background: 'rgba(10, 12, 16, 0.7)',
+                borderRadius: '10px',
+                border: '1px solid rgba(255,255,255,0.06)',
+                marginBottom: '16px',
+                fontSize: '0.82rem'
+              }}>
+                <div>
+                  <span style={{ color: '#64748B', display: 'block', fontSize: '0.75rem' }}>Cliente Ouro</span>
+                  <strong style={{ color: '#F59E0B' }}>{current.clientRating}</strong>
+                  <span style={{ display: 'block', color: '#94A3B8', fontSize: '0.72rem' }}>{current.clientHireRate}</span>
+                </div>
+
+                <div>
+                  <span style={{ color: '#64748B', display: 'block', fontSize: '0.75rem' }}>Concorrência</span>
+                  <strong style={{ color: '#34D399' }}>{current.proposalsCount}</strong>
+                  <span style={{ display: 'block', color: '#94A3B8', fontSize: '0.72rem' }}>Poucos concorrentes</span>
+                </div>
+
+                <div>
+                  <span style={{ color: '#64748B', display: 'block', fontSize: '0.75rem' }}>Chance Contratação</span>
+                  <strong style={{ color: '#34D399', fontSize: '0.9rem' }}>{current.chance}</strong>
+                  <span style={{ display: 'block', color: '#94A3B8', fontSize: '0.72rem' }}>Alta aprovação</span>
+                </div>
+              </div>
+
               {/* Tags */}
-              <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginBottom: '16px' }}>
+              <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginBottom: '14px' }}>
                 {current.tags.map((t, idx) => (
                   <span key={idx} style={{
                     fontSize: '0.75rem',
@@ -163,7 +210,7 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
                 ))}
               </div>
 
-              {/* Budget Row */}
+              {/* Budget */}
               <div style={{
                 display: 'flex',
                 justifyContent: 'space-between',
@@ -179,14 +226,14 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
               </div>
             </div>
 
-            {/* Interactive Button */}
+            {/* Action */}
             <div style={{ marginTop: '20px' }}>
               <button
                 className="btn-primary"
                 onClick={onOpenTrialModal}
                 style={{ width: '100%', justifyContent: 'center', padding: '14px', borderRadius: '10px' }}
               >
-                <span>Enviar Proposta no {current.platform}</span>
+                <span>Quero Receber Projetos Agora</span>
                 <ArrowUpRight size={18} />
               </button>
             </div>
