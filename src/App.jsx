@@ -1,48 +1,44 @@
 import React, { useState } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
-import RadarSimulation from './components/RadarSimulation';
-import Metrics from './components/Metrics';
 import Features from './components/Features';
-import RoiCalculator from './components/RoiCalculator';
+import ComoFunciona from './components/ComoFunciona';
+import ExemploAlerta from './components/ExemploAlerta';
 import Pricing from './components/Pricing';
-import Testimonials from './components/Testimonials';
 import Faq from './components/Faq';
 import LeadModal from './components/LeadModal';
+import { Send, Radio } from 'lucide-react';
 
 export default function App() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [selectedOpportunity, setSelectedOpportunity] = useState(null);
 
-  const handleOpenModal = (item = null) => {
-    setSelectedOpportunity(item);
+  const handleOpenModal = () => {
     setIsModalOpen(true);
   };
 
   const handleCloseModal = () => {
     setIsModalOpen(false);
-    setSelectedOpportunity(null);
   };
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: '#07090E' }}>
-      <Header onOpenTrialModal={() => handleOpenModal()} />
+    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: '#0A0C10' }}>
+      {/* Header */}
+      <Header onOpenTrialModal={handleOpenModal} />
       
+      {/* Main Page Sections */}
       <main style={{ flex: 1 }}>
-        <Hero onOpenTrialModal={() => handleOpenModal()} />
-        <Metrics />
-        <RadarSimulation onSelectOpportunity={(item) => handleOpenModal(item)} />
+        <Hero onOpenTrialModal={handleOpenModal} />
         <Features />
-        <RoiCalculator onOpenTrialModal={() => handleOpenModal()} />
-        <Pricing onOpenTrialModal={() => handleOpenModal()} />
-        <Testimonials />
+        <ComoFunciona onOpenTrialModal={handleOpenModal} />
+        <ExemploAlerta onOpenTrialModal={handleOpenModal} />
+        <Pricing onOpenTrialModal={handleOpenModal} />
         <Faq />
       </main>
 
-      {/* Footer */}
+      {/* Footer Minimalista */}
       <footer style={{
-        background: '#04060A',
-        borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+        background: '#06070A',
+        borderTop: '1px solid rgba(255, 255, 255, 0.07)',
         padding: '60px 0 30px 0',
         color: '#94A3B8'
       }}>
@@ -50,49 +46,51 @@ export default function App() {
           <div className="grid-4" style={{ marginBottom: '40px', gap: '32px' }}>
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
-                <span style={{ fontSize: '1.4rem', fontWeight: '800', color: '#FFF' }}>
-                  📡 Radar<span style={{ color: '#00F2FE' }}>.AI</span>
+                <Radio size={20} color="#34D399" />
+                <span style={{ fontSize: '1.15rem', fontWeight: '800', color: '#FFF' }}>
+                  Radar<span style={{ color: '#34D399' }}>.freelance</span>
                 </span>
               </div>
               <p style={{ fontSize: '0.88rem', lineHeight: '1.6' }}>
-                Varredura de licitações, leilões e contratos para acelerar vendas B2B com Inteligência Artificial.
+                Automação e varredura inteligente de projetos no Workana, 99Freelas e Upwork entregues instantaneamente no Telegram.
               </p>
             </div>
             <div>
-              <h4 style={{ color: '#FFF', fontSize: '0.9rem', fontWeight: '700', marginBottom: '12px' }}>Soluções</h4>
+              <h4 style={{ color: '#FFF', fontSize: '0.88rem', fontWeight: '700', marginBottom: '12px' }}>Plataformas</h4>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.85rem' }}>
-                <li><a href="#simulador" style={{ color: '#94A3B8', textDecoration: 'none' }}>Licitações Públicas</a></li>
-                <li><a href="#simulador" style={{ color: '#94A3B8', textDecoration: 'none' }}>Leads B2B</a></li>
-                <li><a href="#recursos" style={{ color: '#94A3B8', textDecoration: 'none' }}>Leitor de Editais PDF</a></li>
+                <li><a href="#exemplo-alerta" style={{ color: '#94A3B8', textDecoration: 'none' }}>Workana Alert Bot</a></li>
+                <li><a href="#exemplo-alerta" style={{ color: '#94A3B8', textDecoration: 'none' }}>99Freelas Monitor</a></li>
+                <li><a href="#exemplo-alerta" style={{ color: '#94A3B8', textDecoration: 'none' }}>Upwork Instant Notifications</a></li>
               </ul>
             </div>
             <div>
-              <h4 style={{ color: '#FFF', fontSize: '0.9rem', fontWeight: '700', marginBottom: '12px' }}>Links Rápidos</h4>
+              <h4 style={{ color: '#FFF', fontSize: '0.88rem', fontWeight: '700', marginBottom: '12px' }}>Navegação</h4>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '0.85rem' }}>
-                <li><a href="#precos" style={{ color: '#94A3B8', textDecoration: 'none' }}>Planos & Preços</a></li>
-                <li><a href="#faq" style={{ color: '#94A3B8', textDecoration: 'none' }}>Perguntas Frequentes</a></li>
-                <li><a href="https://github.com/edvan-santos/radar-de-oportunidades" target="_blank" rel="noreferrer" style={{ color: '#00F2FE', textDecoration: 'none' }}>GitHub Repository ↗</a></li>
+                <li><a href="#beneficios" style={{ color: '#94A3B8', textDecoration: 'none' }}>Benefícios</a></li>
+                <li><a href="#como-funciona" style={{ color: '#94A3B8', textDecoration: 'none' }}>Como Funciona</a></li>
+                <li><a href="#planos" style={{ color: '#94A3B8', textDecoration: 'none' }}>Planos & Preços</a></li>
+                <li><a href="https://github.com/edvan-santos/radar-de-oportunidades" target="_blank" rel="noreferrer" style={{ color: '#34D399', textDecoration: 'none' }}>Repositório GitHub ↗</a></li>
               </ul>
             </div>
             <div>
-              <h4 style={{ color: '#FFF', fontSize: '0.9rem', fontWeight: '700', marginBottom: '12px' }}>Status</h4>
-              <div style={{ fontSize: '0.82rem', color: '#10B981', fontWeight: '700', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <span className="dot-pulse" style={{ background: '#10B981', boxShadow: '0 0 8px #10B981' }}></span>
-                Monitoramento 24/7 Ativo
+              <h4 style={{ color: '#FFF', fontSize: '0.88rem', fontWeight: '700', marginBottom: '12px' }}>Status da API</h4>
+              <div style={{ fontSize: '0.82rem', color: '#34D399', fontWeight: '700', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                <span className="dot-active"></span>
+                Servidor Telegram: 100% Online
               </div>
             </div>
           </div>
+
           <div style={{ paddingTop: '20px', borderTop: '1px solid rgba(255,255,255,0.06)', textAlign: 'center', fontSize: '0.82rem' }}>
-            © {new Date().getFullYear()} Radar de Oportunidades SaaS. Todos os direitos reservados.
+            © {new Date().getFullYear()} Radar de Oportunidades Freelance. Todos os direitos reservados.
           </div>
         </div>
       </footer>
 
-      {/* Conversion Modal */}
+      {/* Modal de Ativação do Telegram */}
       <LeadModal
         isOpen={isModalOpen}
         onClose={handleCloseModal}
-        preselectedItem={selectedOpportunity}
       />
     </div>
   );

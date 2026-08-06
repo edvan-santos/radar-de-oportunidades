@@ -1,104 +1,77 @@
-import React, { useState } from 'react';
-import { Radar, ArrowRight, ShieldCheck, Menu, X, Sparkles } from 'lucide-react';
+import React from 'react';
+import { Send, ArrowRight, Radio } from 'lucide-react';
 
 export default function Header({ onOpenTrialModal }) {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
   return (
     <header style={{
       position: 'sticky',
       top: 0,
       zIndex: 100,
-      backgroundColor: 'rgba(7, 9, 14, 0.85)',
-      backdropFilter: 'blur(12px)',
-      borderBottom: '1px solid rgba(255, 255, 255, 0.08)'
+      backgroundColor: 'rgba(10, 12, 16, 0.85)',
+      backdropFilter: 'blur(16px)',
+      borderBottom: '1px solid rgba(255, 255, 255, 0.07)'
     }}>
       <div className="container" style={{
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
-        height: '80px'
+        height: '76px'
       }}>
-        {/* Logo */}
-        <a href="#" style={{ display: 'flex', alignItems: 'center', gap: '12px', textDecoration: 'none' }}>
+        {/* Brand Logo */}
+        <a href="#" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
           <div style={{
-            width: '42px',
-            height: '42px',
-            borderRadius: '12px',
-            background: 'linear-gradient(135deg, rgba(0,242,254,0.2) 0%, rgba(79,172,254,0.2) 100%)',
-            border: '1px solid rgba(0, 242, 254, 0.4)',
+            width: '38px',
+            height: '38px',
+            borderRadius: '10px',
+            background: 'rgba(16, 185, 129, 0.12)',
+            border: '1px solid rgba(16, 185, 129, 0.3)',
             display: 'flex',
             alignItems: 'center',
-            justifyContent: 'center',
-            boxShadow: '0 0 15px rgba(0, 242, 254, 0.3)'
+            justifyContent: 'center'
           }}>
-            <Radar style={{ color: '#00F2FE', animation: 'spin 12s linear infinite' }} size={24} />
+            <Radio style={{ color: '#34D399' }} size={20} />
           </div>
           <div>
-            <span style={{ fontSize: '1.25rem', fontWeight: '800', color: '#FFF', tracking: '-0.5px' }}>
-              Radar<span style={{ color: '#00F2FE' }}>.AI</span>
+            <span style={{ fontSize: '1.2rem', fontWeight: '800', color: '#FFF', letterSpacing: '-0.3px' }}>
+              Radar<span style={{ color: '#34D399' }}>.freelance</span>
             </span>
-            <div style={{ fontSize: '0.65rem', color: '#94A3B8', fontWeight: '600', letterSpacing: '1px', textTransform: 'uppercase' }}>
-              Radar de Oportunidades
-            </div>
           </div>
         </a>
 
-        {/* Status Indicator */}
-        <div className="badge-pulse" style={{ display: 'none', mdDisplay: 'flex' }}>
-          <div className="dot-pulse"></div>
-          <span>IA Monitorando 24/7 (99.9% Uptime)</span>
+        {/* Telegram Status Badge */}
+        <div className="status-pill" style={{ display: 'flex' }}>
+          <div className="dot-active"></div>
+          <span>Robô Workana & Telegram: Operacional</span>
         </div>
 
-        {/* Desktop Navigation Links */}
-        <nav style={{ display: 'flex', alignItems: 'center', gap: '32px' }} className="desktop-nav">
-          <a href="#como-funciona" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.95rem', transition: 'color 0.2s' }}>
+        {/* Minimal Navigation */}
+        <nav style={{ display: 'flex', alignItems: 'center', gap: '28px' }}>
+          <a href="#beneficios" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.9rem' }}>
+            Benefícios
+          </a>
+          <a href="#como-funciona" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.9rem' }}>
             Como Funciona
           </a>
-          <a href="#recursos" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.95rem', transition: 'color 0.2s' }}>
-            Recursos
+          <a href="#exemplo-alerta" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.9rem' }}>
+            Alerta no Telegram
           </a>
-          <a href="#simulador" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.95rem', transition: 'color 0.2s' }}>
-            Simulador ROI
-          </a>
-          <a href="#precos" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.95rem', transition: 'color 0.2s' }}>
+          <a href="#planos" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.9rem' }}>
             Planos
           </a>
-          <a href="#faq" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.95rem', transition: 'color 0.2s' }}>
+          <a href="#faq" style={{ color: '#94A3B8', textDecoration: 'none', fontWeight: '500', fontSize: '0.9rem' }}>
             FAQ
           </a>
         </nav>
 
-        {/* Action Buttons */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+        {/* CTAs */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
           <button 
-            className="btn-secondary" 
+            className="btn-primary"
             onClick={onOpenTrialModal}
-            style={{ padding: '8px 16px', fontSize: '0.85rem' }}
+            style={{ padding: '10px 18px', fontSize: '0.88rem' }}
           >
-            Entrar
-          </button>
-          <button 
-            className="btn-primary" 
-            onClick={onOpenTrialModal}
-          >
-            <span>Testar Grátis</span>
-            <ArrowRight size={16} />
-          </button>
-
-          {/* Mobile menu toggle */}
-          <button 
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            style={{
-              background: 'none',
-              border: 'none',
-              color: '#FFF',
-              cursor: 'pointer',
-              display: 'none'
-            }}
-            className="mobile-toggle"
-          >
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            <Send size={15} />
+            <span>Testar no Telegram</span>
           </button>
         </div>
       </div>
