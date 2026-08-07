@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { Send, ArrowUpRight, Star, Flame, Trophy, CheckCircle2 } from 'lucide-react';
+import { Send, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 
 export default function ExemploAlerta({ onOpenTrialModal }) {
-  const [activeCategory, setActiveCategory] = useState('dev');
+  const [activeCategory, setActiveCategory] = useState('ti');
 
   const alertExamples = {
-    dev: {
-      category: 'Desenvolvimento Web / SaaS',
+    ti: {
+      category: 'TI e Programação',
       platform: 'WORKANA PRO',
       platformColor: '#F59E0B',
       title: '💻 Criação de Dashboard Web SaaS em React + Node.js',
@@ -21,7 +21,7 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
       tags: ['React', 'Node.js', 'Stripe API', 'TypeScript']
     },
     design: {
-      category: 'UI/UX & Mobile Design',
+      category: 'Design e Multimedia',
       platform: 'WORKANA PRO',
       platformColor: '#F59E0B',
       title: '🎨 Redesign Completo de App Mobile iOS/Android no Figma',
@@ -35,35 +35,95 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
       chance: 'Alta 🔥',
       tags: ['Figma', 'UI/UX', 'Design System', 'Mobile']
     },
-    copy: {
-      category: 'Copywriting & Vendas',
+    traducao: {
+      category: 'Tradução e conteúdos',
+      platform: 'WORKANA PRO',
+      platformColor: '#F59E0B',
+      title: '✍️ Tradução e Localização de E-book Técnico (Inglês para Português)',
+      description: 'Buscamos tradutor com experiência em tecnologia e negócios para traduzir e-book de 80 páginas de Inteligência Artificial aplicada.',
+      budget: 'R$ 1.800,00 – R$ 3.200,00',
+      time: 'Há 32 segundos',
+      match: 95,
+      clientRating: '★★★★☆',
+      clientHireRate: '88% dos projetos contratados',
+      proposalsCount: '2 propostas enviadas',
+      chance: 'Alta 🔥',
+      tags: ['Tradução', 'Inglês/PT-BR', 'E-book', 'Localização']
+    },
+    marketing: {
+      category: 'Marketing e Vendas',
       platform: '99FREELAS',
       platformColor: '#10B981',
-      title: '✍️ Escrita de VSL + Página de Vendas para Lançamento',
-      description: 'Contratação de copywriter sênior para estruturar script de vídeo de vendas (15 min) e landing page de alta conversão para infoproduto.',
-      budget: 'R$ 2.500,00 – R$ 4.200,00',
+      title: '📈 Escrita de VSL + Gestão de Campanhas de Tráfego Pago (Meta & Google)',
+      description: 'Contratação de especialista em marketing para criar estratégia de tráfego pago e landing page de alta conversão para infoproduto.',
+      budget: 'R$ 3.000,00 – R$ 5.000,00',
       time: 'Há 45 segundos',
       match: 96,
       clientRating: '★★★★☆',
       clientHireRate: '85% dos projetos contratados',
       proposalsCount: '4 propostas enviadas',
       chance: 'Alta 🔥',
-      tags: ['Copywriting', 'VSL', 'Landing Page', 'Vendas']
+      tags: ['Tráfego Pago', 'Meta Ads', 'Google Ads', 'Vendas']
     },
-    data: {
-      category: 'Python, IA & Automação',
-      platform: 'UPWORK',
-      platformColor: '#8B5CF6',
-      title: '🐍 Script de Web Scraping & Automação de Dados em Python',
-      description: 'Desenvolvimento de automação em Python (Playwright / Selenium) para extração periódica de dados de e-commerce com envio para PostgreSQL.',
-      budget: 'USD $800,00 – $1.500,00 (~R$ 7.500)',
+    suporte: {
+      category: 'Suporte Administrativo',
+      platform: 'WORKANA PRO',
+      platformColor: '#F59E0B',
+      title: '📋 Assistente Virtual para Atendimento e Organização de CRM',
+      description: 'Procuramos assistente virtual para gestão de e-mails, agendamento de reuniões e atualização diária de leads no CRM HubSpot.',
+      budget: 'R$ 2.000,00 – R$ 3.500,00 /mês',
+      time: 'Há 1 minuto',
+      match: 94,
+      clientRating: '★★★★★',
+      clientHireRate: '92% dos projetos contratados',
+      proposalsCount: '3 propostas enviadas',
+      chance: 'Alta 🔥',
+      tags: ['Assistente Virtual', 'HubSpot', 'Atendimento', 'Admin']
+    },
+    juridico: {
+      category: 'Jurídico',
+      platform: 'WORKANA PRO',
+      platformColor: '#F59E0B',
+      title: '⚖️ Elaboração de Termos de Uso, Política de Privacidade & Contratos SaaS',
+      description: 'Advogado(a) especialista em Direito Digital para adequação à LGPD, termos de serviço e contrato social para startup de tecnologia.',
+      budget: 'R$ 2.800,00 – R$ 4.500,00',
       time: 'Há 1 minuto',
       match: 98,
       clientRating: '★★★★★',
-      clientHireRate: '91% dos projetos contratados',
+      clientHireRate: '90% dos projetos contratados',
       proposalsCount: '1 proposta enviada',
       chance: 'Extrema 🚀',
-      tags: ['Python', 'Web Scraping', 'PostgreSQL', 'Automação']
+      tags: ['Direito Digital', 'LGPD', 'Termos de Uso', 'Contratos']
+    },
+    financas: {
+      category: 'Finanças e Administração',
+      platform: 'WORKANA PRO',
+      platformColor: '#F59E0B',
+      title: '📊 Planejamento Financeiro, Modelagem de Valuation e DRE para Startup',
+      description: 'Profissional de finanças para estruturar DRE projetada, fluxo de caixa e modelo de valuation para rodada de captação com investidores.',
+      budget: 'R$ 4.000,00 – R$ 6.500,00',
+      time: 'Há 2 minutos',
+      match: 96,
+      clientRating: '★★★★☆',
+      clientHireRate: '87% dos projetos contratados',
+      proposalsCount: '2 propostas enviadas',
+      chance: 'Alta 🔥',
+      tags: ['Finanças', 'Valuation', 'DRE', 'Modelagem']
+    },
+    engenharia: {
+      category: 'Engenharia e Manufatura',
+      platform: 'UPWORK',
+      platformColor: '#8B5CF6',
+      title: '🏗️ Projeto Estrutural e Modelagem BIM/AutoCAD para Galpão Industrial',
+      description: 'Engenheiro civil/calculista para desenvolvimento de projeto estrutural em metálica e alvenaria com emissão de ART e pranchas 3D.',
+      budget: 'R$ 5.500,00 – R$ 9.000,00',
+      time: 'Há 2 minutos',
+      match: 97,
+      clientRating: '★★★★★',
+      clientHireRate: '95% dos projetos contratados',
+      proposalsCount: '1 proposta enviada',
+      chance: 'Extrema 🚀',
+      tags: ['Engenharia Civil', 'AutoCAD', 'BIM', 'Estrutura']
     }
   };
 
@@ -77,41 +137,47 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
         <div style={{ textAlign: 'center', maxWidth: '750px', margin: '0 auto 48px auto' }}>
           <div className="status-pill" style={{ marginBottom: '16px' }}>
             <Send size={14} color="#34D399" />
-            <span>Alerta Inteligente Enriquecido</span>
+            <span>Categorias Oficiais Workana</span>
           </div>
           <h2 style={{ fontSize: '2.4rem', fontWeight: '800', marginBottom: '16px' }}>
-            Exemplo da <span className="gradient-text">Notificação Recebida</span> no Telegram
+            Veja Exemplo por <span className="gradient-text">Categoria de Projeto</span>
           </h2>
           <p style={{ color: '#94A3B8', fontSize: '1.05rem' }}>
-            Além do projeto, o robô traz os indicadores decisivos para você saber exatamente onde vale a pena mandar sua proposta.
+            Selecione sua categoria oficial e veja como o robô analisa o cliente, concorrência e chance de fechamento no Telegram.
           </p>
         </div>
 
-        {/* Category Tabs */}
+        {/* Category Tabs (Workana exact match list) */}
         <div style={{
           display: 'flex',
           justifyContent: 'center',
-          gap: '10px',
+          gap: '8px',
           flexWrap: 'wrap',
-          marginBottom: '40px'
+          marginBottom: '40px',
+          maxWidth: '960px',
+          margin: '0 auto 40px auto'
         }}>
           {[
-            { id: 'dev', label: '💻 Desenvolvimento' },
-            { id: 'design', label: '🎨 Design UI/UX' },
-            { id: 'copy', label: '✍️ Copywriting' },
-            { id: 'data', label: '🐍 Python & IA' },
+            { id: 'ti', label: '💻 TI e Programação' },
+            { id: 'design', label: '🎨 Design e Multimedia' },
+            { id: 'traducao', label: '✍️ Tradução e conteúdos' },
+            { id: 'marketing', label: '📈 Marketing e Vendas' },
+            { id: 'suporte', label: '📋 Suporte Administrativo' },
+            { id: 'juridico', label: '⚖️ Jurídico' },
+            { id: 'financas', label: '📊 Finanças e Administração' },
+            { id: 'engenharia', label: '🏗️ Engenharia e Manufatura' },
           ].map((cat) => (
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
               style={{
-                padding: '10px 22px',
+                padding: '10px 18px',
                 borderRadius: '999px',
                 border: activeCategory === cat.id ? '1px solid #34D399' : '1px solid rgba(255,255,255,0.08)',
                 background: activeCategory === cat.id ? 'rgba(52, 211, 153, 0.12)' : 'rgba(18, 21, 28, 0.6)',
                 color: activeCategory === cat.id ? '#34D399' : '#94A3B8',
                 fontWeight: '600',
-                fontSize: '0.9rem',
+                fontSize: '0.88rem',
                 cursor: 'pointer',
                 transition: 'all 0.2s ease'
               }}
@@ -133,7 +199,7 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
                 </div>
                 <div>
                   <span style={{ fontWeight: '700', fontSize: '0.95rem', color: '#FFF' }}>Radar de Oportunidades</span>
-                  <span style={{ fontSize: '0.78rem', color: '#64748B', display: 'block' }}>alerta de alta conversão</span>
+                  <span style={{ fontSize: '0.78rem', color: '#64748B', display: 'block' }}>categoria: {current.category}</span>
                 </div>
               </div>
               <span style={{
@@ -164,7 +230,7 @@ export default function ExemploAlerta({ onOpenTrialModal }) {
                 {current.description}
               </p>
 
-              {/* Rich Intelligence Grid requested by User */}
+              {/* Rich Intelligence Grid */}
               <div style={{
                 display: 'grid',
                 gridTemplateColumns: '1fr 1fr 1fr',

@@ -8,7 +8,7 @@ export default function LeadModal({ isOpen, onClose }) {
     name: '',
     email: '',
     telegram: '',
-    category: 'dev',
+    category: 'ti',
     keywords: ''
   });
 
@@ -86,7 +86,7 @@ export default function LeadModal({ isOpen, onClose }) {
             </h3>
 
             <p style={{ color: '#94A3B8', fontSize: '0.9rem', marginBottom: '24px' }}>
-              Defina seu usuário do Telegram para receber o convite para o Bot Oficial do Radar.
+              Informe seus dados para conectar o bot oficial e receber alertas das suas categorias preferidas.
             </p>
 
             <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
@@ -163,7 +163,7 @@ export default function LeadModal({ isOpen, onClose }) {
 
               <div>
                 <label style={{ display: 'block', color: '#CBD5E1', fontSize: '0.85rem', fontWeight: '600', marginBottom: '6px' }}>
-                  Área Principal de Atuação *
+                  Categoria de Projeto Principal *
                 </label>
                 <select
                   value={formData.category}
@@ -179,11 +179,15 @@ export default function LeadModal({ isOpen, onClose }) {
                     outline: 'none'
                   }}
                 >
-                  <option value="dev">💻 Desenvolvimento Web & Mobile</option>
-                  <option value="design">🎨 UI/UX & Graphic Design</option>
-                  <option value="copy">✍️ Copywriting & Redação</option>
-                  <option value="data">🐍 Python, Dados & Automação</option>
-                  <option value="marketing">📈 Gestão de Tráfego & Marketing</option>
+                  <option value="todas">✅ Todas as categorias</option>
+                  <option value="ti">💻 TI e Programação</option>
+                  <option value="design">🎨 Design e Multimedia</option>
+                  <option value="traducao">✍️ Tradução e conteúdos</option>
+                  <option value="marketing">📈 Marketing e Vendas</option>
+                  <option value="suporte">📋 Suporte Administrativo</option>
+                  <option value="juridico">⚖️ Jurídico</option>
+                  <option value="financas">📊 Finanças e Administração</option>
+                  <option value="engenharia">🏗️ Engenharia e Manufatura</option>
                 </select>
               </div>
 
@@ -193,7 +197,7 @@ export default function LeadModal({ isOpen, onClose }) {
                 </label>
                 <input
                   type="text"
-                  placeholder="Ex: React, Figma, Shopify, WordPress"
+                  placeholder="Ex: React, Figma, Shopify, Contratos"
                   value={formData.keywords}
                   onChange={(e) => setFormData({ ...formData, keywords: e.target.value })}
                   style={{
